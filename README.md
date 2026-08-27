@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Andaaz
 ===============================================================================================================================
 
-CSE (AI & ML) Student | AI & Data Science Enthusiast | Building AI-powered Solutions
+CSE (AI & ML) Student | Data Engineering | Cloud Data Pipelines
 ------------------------------------------------------------------------------------
 
 I'm a Computer Science graduate focused on building reliable, production-grade data pipelines. My work spans ELT pipeline design, cloud data warehousing (AWS), and Medallion Architecture — most recently building an end-to-end pipeline at Cognizant with staging/transformation/warehouse layers, audit logging, and data validation on Redshift Serverless.
